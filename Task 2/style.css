@@ -16,6 +16,24 @@ body {
     color: #ffffff;
 }
 
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    position: absolute;
+    top: 5rem;
+}
+
+.hero-section h1 {
+    font-size: 70px;
+    color: white;
+    font-weight: bolder;
+}
+
+.hero-section h2 {
+    color: rgb(73, 72, 72);
+}
+
 .main-content {
     width: 420px;
     height: 680px;
@@ -30,6 +48,8 @@ body {
     padding: 28px 24px;
     display: flex;
     flex-direction: column;
+    position: absolute;
+    top: 20rem;
 }
 
 .main-content h1 {
